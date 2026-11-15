@@ -10,7 +10,7 @@ const HOST = '0.0.0.0';
 const PORT = Number(process.env.PORT) || 8080;
 
 const MATCH_DURATION_MS = 10 * 60 * 1000;
-const MIN_ROOM_PLAYERS = 4;
+const MIN_ROOM_PLAYERS = 1;
 const RECONNECT_GRACE_MS = 60 * 1000;
 const PING_TIMEOUT_MS = 5 * 1000;
 

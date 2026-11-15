@@ -9,6 +9,9 @@
         },
         "middle_hull": {
             "max_hp": 175
+        },
+        "borov_hull": {
+            "max_hp": 190
         }
     },
     "turrets": {
@@ -39,6 +42,16 @@
                 "speed": 750,
                 "lifetime": 1.5,
                 "fire_cooldown": 6,
+                "projectiles_per_shot": 1
+            }
+        },
+        "gauss_gun_turret": {
+            "weapon": {
+                "damage": 52,
+                "min_damage": 1,
+                "speed": 850,
+                "lifetime": 2,
+                "fire_cooldown": 5.5,
                 "projectiles_per_shot": 1
             }
         }

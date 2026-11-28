@@ -49,7 +49,7 @@
       "weapon": {
         "damage": 52,
         "min_damage": 1,
-        "speed": 1050,
+        "speed": 1250,
         "lifetime": 1.75,
         "fire_cooldown": 5.5,
         "projectiles_per_shot": 1,

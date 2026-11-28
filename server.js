@@ -1368,12 +1368,10 @@ function registerHit(ws, message) {
     shooter.lastHitAt = now;
     shot.hitTargets.add(target.id);
 
-    // Damage comes from the projectile profile stored at shot registration.
+    // Gauss halves damage for each previous target hit by this projectile.
     let damage = calculateBaseDamage(shot, now);
-
-    // Gauss damage halves per already-registered tank hit.
     if (shot.projectile.penetration === true) {
-        damage = Math.floor(damage / (2 ** shot.hitTargets.size));
+        damage = Math.floor(damage / (2 ** Math.max(0, shot.hitTargets.size - 1)));
     }
 
     const impactAngleDeg = getImpactAngleDeg(

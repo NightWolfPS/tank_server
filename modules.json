@@ -1,60 +1,60 @@
 {
-    "version": 1,
-    "hulls": {
-        "light_hull": {
-            "max_hp": 100
-        },
-        "weight_hull": {
-            "max_hp": 225
-        },
-        "middle_hull": {
-            "max_hp": 175
-        },
-        "borov_hull": {
-            "max_hp": 190
-        }
+  "version": 1,
+  "hulls": {
+    "light_hull": {
+      "max_hp": 100
     },
-    "turrets": {
-        "tank_turret": {
-            "weapon": {
-                "damage": 40,
-                "min_damage": 1,
-                "speed": 750,
-                "lifetime": 1.5,
-                "fire_cooldown": 0.5,
-                "projectiles_per_shot": 1
-            }
-        },
-        "twin_barrel_turret": {
-            "weapon": {
-                "damage": 15,
-                "min_damage": 1,
-                "speed": 750,
-                "lifetime": 1.5,
-                "fire_cooldown": 0.8,
-                "projectiles_per_shot": 1
-            }
-        },
-        "heavy_turret": {
-            "weapon": {
-                "damage": 65,
-                "min_damage": 1,
-                "speed": 750,
-                "lifetime": 1.5,
-                "fire_cooldown": 6,
-                "projectiles_per_shot": 1
-            }
-        },
-        "gauss_gun_turret": {
-            "weapon": {
-                "damage": 52,
-                "min_damage": 1,
-                "speed": 850,
-                "lifetime": 2,
-                "fire_cooldown": 5.5,
-                "projectiles_per_shot": 1,
-                "penetration": true
-            }
-        }
+    "weight_hull": {
+      "max_hp": 225
+    },
+    "middle_hull": {
+      "max_hp": 175
+    },
+    "borov_hull": {
+      "max_hp": 190
     }
+  },
+  "turrets": {
+    "tank_turret": {
+      "weapon": {
+        "damage": 40,
+        "min_damage": 1,
+        "speed": 750,
+        "lifetime": 1.5,
+        "fire_cooldown": 0.5,
+        "projectiles_per_shot": 1
+      }
+    },
+    "twin_barrel_turret": {
+      "weapon": {
+        "damage": 15,
+        "min_damage": 1,
+        "speed": 750,
+        "lifetime": 1.5,
+        "fire_cooldown": 0.8,
+        "projectiles_per_shot": 1
+      }
+    },
+    "heavy_turret": {
+      "weapon": {
+        "damage": 65,
+        "min_damage": 1,
+        "speed": 750,
+        "lifetime": 1.5,
+        "fire_cooldown": 6,
+        "projectiles_per_shot": 1
+      }
+    },
+    "gauss_gun_turret": {
+      "weapon": {
+        "damage": 52,
+        "min_damage": 1,
+        "speed": 850,
+        "lifetime": 2,
+        "fire_cooldown": 5.5,
+        "projectiles_per_shot": 1,
+        "penetration": true
+      }
+    }
+  }
 }

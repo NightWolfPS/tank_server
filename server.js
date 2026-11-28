@@ -182,7 +182,8 @@ function getWeaponProfile(turretId) {
         damage: weapon.damage,
         min_damage: weapon.min_damage,
         speed: weapon.speed,
-        lifetime: weapon.lifetime
+        lifetime: weapon.lifetime,
+        penetration: weapon.penetration === true
     };
 }
 
@@ -1369,6 +1370,11 @@ function registerHit(ws, message) {
 
     // Damage comes from the projectile profile stored at shot registration.
     let damage = calculateBaseDamage(shot, now);
+
+    // Gauss damage halves per already-registered tank hit.
+    if (shot.projectile.penetration === true) {
+        damage = Math.floor(damage / (2 ** shot.hitTargets.size));
+    }
 
     const impactAngleDeg = getImpactAngleDeg(
         shot,
